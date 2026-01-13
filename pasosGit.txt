@@ -1,0 +1,33 @@
+1) git init
+git status
+2) git add .
+3) git commit -m "mensaje"
+3) git remote -v (para saber en que repo estoy)  
+git branch -M main (para pasar de Master a main si esta en mster la rama) 
+4) git remote add origin http://dev.example.com/john.git (si no tengo repo remoto) 
+5) git tag v1.0.0             
+6) git push origin main --tags (solo cuando tiene tag)
+git push origin main (cuando no tiene tag)
+git push (cuando ya estamos en la rama no es necesario poner origin main)
+
+ESTE SI ES PARA ACTUALIZAR SU REPO: 
+1) git status
+2) git add .
+3) git commit -m "mensaje" (Solo si no lo subí a GitHub)
+git remote -v (para saber en que repo estoy)  
+git remote add origin http://dev.example.com/john.git (si no tengo repo remoto) 
+4) git tag v1.0.0 (solo su lleva tag)             
+5) git push origin main --tags (solo cuando tiene tag)
+git push origin main (cuando no tiene tag)
+git push (cuando ya estamos en la rama no es necesario poner origin main)
+
+1) git clone URL_REPO
+2) git checkout -b develop
+3) git push --set-upstream origin develop
+4) git status
+5) git add src/main/java/com/comercio/pagos/controllers/PaymentController.java (O TODO git add .)
+6) git commit -m "nuevo comentario"
+7) git push
+8) Ver imagen
+9) cambiar rama (ejemplo de develop ir a main)
+10) bajar los cambios con git pull
